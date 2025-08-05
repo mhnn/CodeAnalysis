@@ -1,0 +1,11 @@
+D:\Documents\ProjectManagement\CodeAnalysis.Model\obj\Debug\net8.0\CodeAnalysis.Model.GeneratedMSBuildEditorConfig.editorconfig
+D:\Documents\ProjectManagement\CodeAnalysis.Model\obj\Debug\net8.0\CodeAnalysis.Model.AssemblyInfoInputs.cache
+D:\Documents\ProjectManagement\CodeAnalysis.Model\obj\Debug\net8.0\CodeAnalysis.Model.AssemblyInfo.cs
+D:\Documents\ProjectManagement\CodeAnalysis.Model\obj\Debug\net8.0\CodeAnalysis.Model.csproj.CoreCompileInputs.cache
+D:\Documents\ProjectManagement\CodeAnalysis.Model\bin\Debug\net8.0\CodeAnalysis.Model.deps.json
+D:\Documents\ProjectManagement\CodeAnalysis.Model\bin\Debug\net8.0\CodeAnalysis.Model.dll
+D:\Documents\ProjectManagement\CodeAnalysis.Model\bin\Debug\net8.0\CodeAnalysis.Model.pdb
+D:\Documents\ProjectManagement\CodeAnalysis.Model\obj\Debug\net8.0\CodeAnalysis.Model.dll
+D:\Documents\ProjectManagement\CodeAnalysis.Model\obj\Debug\net8.0\refint\CodeAnalysis.Model.dll
+D:\Documents\ProjectManagement\CodeAnalysis.Model\obj\Debug\net8.0\CodeAnalysis.Model.pdb
+D:\Documents\ProjectManagement\CodeAnalysis.Model\obj\Debug\net8.0\ref\CodeAnalysis.Model.dll

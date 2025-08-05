@@ -1,0 +1,17 @@
+D:\Documents\ProjectManagement\CodeAnalysis.Data\obj\Debug\net8.0\CodeAnalysis.Data.csproj.AssemblyReference.cache
+D:\Documents\ProjectManagement\CodeAnalysis.Data\obj\Debug\net8.0\CodeAnalysis.Data.GeneratedMSBuildEditorConfig.editorconfig
+D:\Documents\ProjectManagement\CodeAnalysis.Data\obj\Debug\net8.0\CodeAnalysis.Data.AssemblyInfoInputs.cache
+D:\Documents\ProjectManagement\CodeAnalysis.Data\obj\Debug\net8.0\CodeAnalysis.Data.AssemblyInfo.cs
+D:\Documents\ProjectManagement\CodeAnalysis.Data\obj\Debug\net8.0\CodeAnalysis.Data.csproj.CoreCompileInputs.cache
+D:\Documents\ProjectManagement\CodeAnalysis.Data\bin\Debug\net8.0\CodeAnalysis.Data.deps.json
+D:\Documents\ProjectManagement\CodeAnalysis.Data\bin\Debug\net8.0\CodeAnalysis.Data.dll
+D:\Documents\ProjectManagement\CodeAnalysis.Data\bin\Debug\net8.0\CodeAnalysis.Data.pdb
+D:\Documents\ProjectManagement\CodeAnalysis.Data\bin\Debug\net8.0\CodeAnalysis.Model.dll
+D:\Documents\ProjectManagement\CodeAnalysis.Data\bin\Debug\net8.0\CodeAnalysis.Until.dll
+D:\Documents\ProjectManagement\CodeAnalysis.Data\bin\Debug\net8.0\CodeAnalysis.Model.pdb
+D:\Documents\ProjectManagement\CodeAnalysis.Data\bin\Debug\net8.0\CodeAnalysis.Until.pdb
+D:\Documents\ProjectManagement\CodeAnalysis.Data\obj\Debug\net8.0\CodeAnal.19823953.Up2Date
+D:\Documents\ProjectManagement\CodeAnalysis.Data\obj\Debug\net8.0\CodeAnalysis.Data.dll
+D:\Documents\ProjectManagement\CodeAnalysis.Data\obj\Debug\net8.0\refint\CodeAnalysis.Data.dll
+D:\Documents\ProjectManagement\CodeAnalysis.Data\obj\Debug\net8.0\CodeAnalysis.Data.pdb
+D:\Documents\ProjectManagement\CodeAnalysis.Data\obj\Debug\net8.0\ref\CodeAnalysis.Data.dll
